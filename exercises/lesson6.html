@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>lesson6 </title>
+</head>
+
+<body>
+  <script>
+    let hour = 7;
+    let name = 'Boonyapat Sompet'
+    if (hour >= 6 && hour <= 12) {
+      console.log(`Good moring ${name}`);
+    } else if (hour >= 13 && hour <= 17) {
+      console.log(`Good afternoon! ${name}`);
+    } else {
+      console.log('Good nigth! ');
+    }
+
+
+    let randomNumber = Math.random();
+    console.log(randomNumber);
+    let result;
+    if (randomNumber < 0.5) {
+      result = 'heads';
+      console.log(result);
+    } else {
+      result = 'tails';
+      console.log(result);
+    }
+
+    let guess = 'tails';
+    if (guess === result) {
+      console.log('you win');
+    } else {
+      console.log('you lose');
+    }
+
+
+
+  </script>
+
+
+</body>
+
+</html>

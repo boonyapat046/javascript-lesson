@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>lesson7</title>
+</head>
+
+<body>
+
+
+</body>
+<script>
+  function greet(name) {
+    console.log(`hello ${name}`);
+    if (!name) {
+      console.log('Hi there')
+      alert('เติมชืื่อของมึงก่อนอีสัส')
+    }
+  }
+  greet('boonyapat');
+
+  function convertToFahrenheit(celsius, unit) {
+    fahrenheit = (celsius * 9 / 5) + 32;
+    console.log(`${fahrenheit}${unit}`);
+    if (!celsius) {
+      console.log('fill your tem');
+    }
+  }
+  convertToFahrenheit(25, 'F');
+
+  function convertToCelsius(fahrenheit, unit) {
+    celsius = (fahrenheit - 32) * 5 / 9;
+    console.log(`${celsius}${unit}`);
+    if (!fahrenheit) {
+      console.log('fill your tem');
+    }
+  }
+  convertToCelsius(86, 'C');
+
+
+  function convertLength(length, from, to) {
+
+    if (from !== 'km' && from !== 'miles' && from !== 'ft') {
+      return `invalid${from}`;
+    }
+    if (to !== 'km' && to !== 'miles' && to !== 'ft') {
+      return `invalid${to}`;
+    }
+
+    if (from === to) {
+      return `${length} ${to}`;
+
+    }
+    if (from === 'miles' && to === 'km') {
+      const result = length * 1.6;
+      return `${result} km`;
+    }
+    if (from === 'km' && to === 'miles') {
+      const result = length / 1.6;
+      return `${result} miles`;
+    }
+    if (from === 'miles' && to === 'ft') {
+      const result = length * 5280;
+      return `${result}ft`;
+    }
+    if (from === 'ft' && to === 'miles') {
+      const result = 5280 / length;
+      return `${result}miles`;
+    }
+    if (from === 'km' && to === 'ft') {
+      const result = length * 3281;
+      return `${result}ft`;
+    }
+    if (from === 'ft' && to === 'km') {
+      const result = length / 3281;
+      return `${result}km`;
+    }
+
+
+  }
+  console.log(convertLength(5, 'lbs', 'ft'));
+
+
+</script>
+
+</html>
